@@ -2,6 +2,14 @@
 
 Snowform 是一个计算机图形学项目，研究雪受到挤压、撞击、风和热量作用时，形状与外观如何改变。它从山坡上的整层积雪模拟到毫米尺度的雪晶。Python 设置材料和边界条件，C++ 推进物理状态，部分高分辨率实验使用 CUDA。Blender 脚本读取模拟结果，重建可见的雪面、冰晶和水体。
 
+## 实验画廊
+
+| | |
+| --- | --- |
+| [![雪面上完整的靴印，鞋跟及前掌的凸纹清晰可辨](docs/gallery/footprint.jpg)](docs/gallery/footprint.jpg)<br>**[脚印压实](demos/demo1_footprint)** · 靴底抬起后，前掌和鞋跟的纹路留在雪里。 | [![透明水滴刚刚落上雪丘，接触处已形成一小片湿润雪面](docs/gallery/droplets.jpg)](docs/gallery/droplets.jpg)<br>**[水滴遇雪](demos/demo2_snow_phase_transition)** · 水滴触到冷雪，透明水膜沿凹陷处铺开。 |
+| [![雪球撞墙后裂成数块，细小雪粒向四周飞散](docs/gallery/snowball.jpg)](docs/gallery/snowball.jpg)<br>**[雪球撞击](demos/demo3_snowball_impact)** · 雪球撞墙后裂成大块，周围飞散出细雪粒。 | [![日照下的雪晶落在褐色叶片上，枝端逐渐融化](docs/gallery/snowflake.jpg)](docs/gallery/snowflake.jpg)<br>**[雪晶融化](demos/demo4_snowflake_melting)** · 日光照到叶面，晶枝与融水在同一片叶子上共存。 |
+| [![单板横切山坡，板刃从弧形雪痕中推出一扇粉雪](docs/gallery/ski-cut.jpg)](docs/gallery/ski-cut.jpg)<br>**[滑雪切削](demos/demo5_ski_cutting)** · 单板沿弧线切入粉雪，板刃把雪推向弯道外侧。 | [![透明水槽中的冰块改变光路，在下方投出明亮的焦散光斑](docs/gallery/ice-prism.jpg)](docs/gallery/ice-prism.jpg)<br>**[浮冰棱镜](demos/demo6_frozen_prism)** · 透过冰和水的光在槽底及下方形成亮斑。 |
+
 ## 先跑一个雪崩
 
 这个算例在斜坡上放置一层雪板和一层较软的底雪。底层下端预设缺口，重力加载后可以观察哪些材料点失去黏结。下面用较粗的网格计算三帧，普通 CPU 即可运行。
@@ -17,7 +25,7 @@ python -m pip install -r requirements.txt
 python avalanche.py outputs/avalanche.npz --dx 0.10 --frames 3
 ```
 
-首次运行会编译本机求解器。本次验证的输出包含 3 帧、每帧 8,820 个材料点，总质量为 188.2368 kg。相同的粒子编号可以跨帧追踪。用下面的命令读取坐标数组的形状、帧率和总质量。
+首次运行会编译本机求解器。本次验证的输出包含 3 帧、每帧 8,820 个材料点，总质量为 188.2368 kg。这三帧覆盖释放后的约 0.083 秒。从侧面看，雪板仍保持大致完整，质心水平向坡脚移动约 6 毫米、下降约 8 毫米。原有缺口之外，32 个材料点新失去黏结。命令生成的 NPZ 保存粒子状态，可用相同编号跨帧追踪。用下面的命令读取坐标数组的形状、帧率和总质量。
 
 ```sh
 python -c "from motion_cache import load_motion; q=load_motion('outputs/avalanche.npz'); print(q['xyz'].shape, q['meta']['fps'], q['mass'].sum())"
