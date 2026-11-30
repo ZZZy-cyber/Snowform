@@ -1,0 +1,37 @@
+# World coordinates are metres, Z up. A frame lasts 1/24 second.
+[terrain]
+slope = 0.43                  # vertical rise per horizontal metre
+toe_x = -0.62                 # end of the main slope
+surface_ripple_m = 0.009
+distant_drift_m = 0.10
+
+[snow]
+slope_friction = 0.105
+flat_friction = 0.78
+contact_friction = 0.57
+position_friction = 0.53
+bond_relaxation = 0.23        # positional correction per iteration
+break_strain = 0.34           # maximum tensile strain of an initial bond
+velocity_damping = 0.38       # inverse seconds
+
+[simulation]
+seed = 109
+gravity = 9.81
+substeps = 4
+contact_iterations = 2
+free_particle_count = 1290    # for the pure-snow experiment
+
+[render]
+width = 960
+samples = 6
+denoise = true
+max_bounces = 3
+voxel_m = 0.046
+surface_level = 0.47
+ground_color = [0.81, 0.91, 0.99]
+snow_color = [0.70, 0.83, 0.94]
+snow_roughness = 0.78
+subsurface = 0.045
+micrograin_scale = 112.0
+sun_energy = 2.15
+sky_energy = 0.40

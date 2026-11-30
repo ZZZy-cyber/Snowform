@@ -1,0 +1,44 @@
+{
+  "radius": 0.045,
+  "density": 220.0,
+  "temperature_C": -5.0,
+  "start": [
+    -3.15,
+    0.0,
+    1.04
+  ],
+  "launch": [
+    7.05,
+    0.14,
+    2.78
+  ],
+  "omega0": [
+    0.7,
+    3.3,
+    -0.6
+  ],
+  "gravity": 9.81,
+  "reference_density": 155,
+  "ice_density": 917,
+  "spacing": {
+    "preview": 0.0063,
+    "final": 0.0043
+  },
+  "modulus_Pa": 1150000,
+  "poisson": 0.2,
+  "tensile_strength_Pa": 8900,
+  "fracture_energy_J_m2": 0.58,
+  "compressive_offset_Pa": 3450,
+  "compressive_hardening_Pa": 13000,
+  "plastic_limit": 0.31,
+  "neck_shear_ratio": 0.32,
+  "friction_snow": 0.28,
+  "friction_wall": 0.32,
+  "wall_dashpot_ratio": 0.32,
+  "bond_dashpot_ratio": 0.055,
+  "free_contact_dashpot_ratio": 0.32,
+  "disorder_log_std": 0.82,
+  "correlation_m": 0.012,
+  "seed": 195029,
+  "impact_duration_s": 0.045
+}

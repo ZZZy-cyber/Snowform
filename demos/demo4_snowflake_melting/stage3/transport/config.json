@@ -1,0 +1,14 @@
+{
+  "rho_kg_m3": 999.84,
+  "mu_Pa_s": 0.00179,
+  "gamma_N_m": 0.0756,
+  "g_m_s2": 9.80665,
+  "young_deg": 12.0,
+  "receding_deg": 8.0,
+  "advancing_deg": 16.0,
+  "patch_spacing_m": 0.000064,
+  "curvature_filter_m": 0.000060,
+  "roughness_resolution_m": 0.0000015,
+  "lateral_hydraulic_substeps": 4,
+  "max_receding_path_m": 0.000060
+}

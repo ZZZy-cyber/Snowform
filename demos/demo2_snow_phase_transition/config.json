@@ -1,0 +1,158 @@
+{
+  "title": "Frozen Touch \u2014 Water Meets Snow",
+  "fps": 30,
+  "seconds": 20,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "cells_xy": 56,
+  "cells_depth": 44,
+  "pitch_m": 0.000625,
+  "temperature_snow_c": -10,
+  "temperature_air_c": -16,
+  "temperature_slate_c": -12,
+  "temperature_water_c": 0.25,
+  "ice_density": 917,
+  "water_density": 1000,
+  "ice_heat_capacity": 2100,
+  "water_heat_capacity": 4200,
+  "latent_heat": 333500,
+  "air_h_w_m2k": 24,
+  "entry_m_s": 0.0003,
+  "gravity_m_s": 0.0012,
+  "capillary_m2_s": 6.5e-07,
+  "dt_s": 0.035,
+  "max_time_s": 1200,
+  "freefall_height_m": 0.011,
+  "drops": [
+    {
+      "impact_s": 0.06,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        -1.4,
+        -0.6
+      ]
+    },
+    {
+      "impact_s": 0.4,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        0.2,
+        0.3
+      ]
+    },
+    {
+      "impact_s": 0.74,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        1.5,
+        -0.3
+      ]
+    },
+    {
+      "impact_s": 1.08,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        0.3,
+        -1.1
+      ]
+    },
+    {
+      "impact_s": 1.42,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        -1.4,
+        -0.6
+      ]
+    },
+    {
+      "impact_s": 1.76,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        0.2,
+        0.3
+      ]
+    },
+    {
+      "impact_s": 2.1,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        1.5,
+        -0.3
+      ]
+    },
+    {
+      "impact_s": 2.44,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        0.3,
+        -1.1
+      ]
+    },
+    {
+      "impact_s": 2.78,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        -1.4,
+        -0.6
+      ]
+    },
+    {
+      "impact_s": 3.12,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        0.2,
+        0.3
+      ]
+    },
+    {
+      "impact_s": 3.46,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        1.5,
+        -0.3
+      ]
+    },
+    {
+      "impact_s": 3.8,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        0.3,
+        -1.1
+      ]
+    },
+    {
+      "impact_s": 4.14,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        -1.4,
+        -0.6
+      ]
+    },
+    {
+      "impact_s": 4.48,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        0.2,
+        0.3
+      ]
+    },
+    {
+      "impact_s": 4.82,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        1.5,
+        -0.3
+      ]
+    },
+    {
+      "impact_s": 5.16,
+      "diameter_mm": 4.0,
+      "xy_mm": [
+        0.3,
+        -1.1
+      ]
+    }
+  ]
+}

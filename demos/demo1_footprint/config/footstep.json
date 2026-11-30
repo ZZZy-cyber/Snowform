@@ -1,0 +1,20 @@
+{
+  "counts": [
+    158,
+    92,
+    28
+  ],
+  "spacing_m": 0.00285,
+  "grid_m": 0.0045,
+  "time_step_s": 1.6e-05,
+  "frame_s": 0.002,
+  "finish_s": 0.09,
+  "gravity_m_s2": 9.81,
+  "physical_horizon_m": 0.003,
+  "visible_terrain_m": 3.6,
+  "friction": 0.35,
+  "seed": 18603,
+  "loading": "deep25",
+  "radiating_sides": true,
+  "requested_depth_m": 0.025
+}

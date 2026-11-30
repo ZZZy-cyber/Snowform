@@ -1,0 +1,6 @@
+# Source files for the accepted dry-snow material. Wind and new grain-scale tests share this entry.
+transport = "wind_fetch.toml"
+fine_sizes = "slider_local.toml"
+settling = "slider_edge.toml"
+bulk = "materials/dry_snow_column_v1.toml"
+ice_density_kg_m3 = 917.0

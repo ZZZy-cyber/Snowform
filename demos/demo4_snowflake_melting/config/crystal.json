@@ -1,0 +1,13 @@
+{
+  "seed": 9417,
+  "mean_radius_mm": 2.18,
+  "lattice_pitch_um": 8.0,
+  "ice_density_kg_m3": 917.0,
+  "ice_heat_capacity_J_kgK": 2100.0,
+  "latent_heat_J_kg": 333500.0,
+  "initial_temperature_K": 270.15,
+  "ice_IOR": 1.311,
+  "ice_roughness": 0.075,
+  "shoulder_growth_mm": 0.0705449,
+  "crown_limit_mm": 0.1165
+}

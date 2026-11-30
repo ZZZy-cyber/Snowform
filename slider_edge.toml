@@ -1,0 +1,11 @@
+side_shedding = true
+
+[settling_proxy]
+diameter_m = 0.000103
+fall_speed_m_s = 0.107
+
+[edge_flow]
+retention = 0.0
+radius_cells = 1.1
+# One air cell (18 mm) passes the incoming slider at 2.8 m/s in 6.43 ms.
+shear_time_s = 0.006428571428571429

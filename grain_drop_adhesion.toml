@@ -1,0 +1,25 @@
+[experiment]
+edge_m = 0.0032
+clearance_m = 0.040
+gravity_m_s2 = 9.81
+postimpact_s = 0.16
+seed = 7183
+
+[contact]
+# Effective neck geometry, fresh hard floor and dry grain friction are scenario assumptions.
+neck_radius_fraction = 0.45
+extra_neck_gap_radii = 0.30
+shear_to_tensile = 0.70
+# Rough cold plate with effective dry adhesion. Stress is per projected grain area.
+floor_friction = 0.68
+floor_rolling_resistance = 0.28
+floor_adhesion_pa = 22.0
+grain_friction = 0.38
+damping_ratio = 0.25
+step_s = 0.000010
+impulse_iterations = 5
+
+# Collision-created ice contacts. Effective tensile stress per smaller projected area.
+pair_adhesion_pa = 38.0
+joint_separation_radii = 0.13
+joint_activation_m_s = 0.025

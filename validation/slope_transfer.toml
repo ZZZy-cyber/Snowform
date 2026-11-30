@@ -1,0 +1,54 @@
+# SI units, Z up. A finite dry-snow sample on a planar bed with a flat runout.
+# Course slope, using a material transfer from the horizontal Gaume et al. PST.
+# 279 kg/m³ is measured; elastic moduli are paper model values; weak p0/M/xi/alpha are fitted inputs.
+[terrain]
+slope = 0.75355405             # tan(37 degrees)
+toe_x = -0.62
+toe_wave_m = 0.0
+surface_ripple_m = 0.0
+distant_drift_m = 0.0
+
+[sample]
+uphill_x = -2.43               # upslope end of sample, on the bed
+length = 1.72                  # parallel to slope
+width = 0.90
+slab_depth = 0.48              # measured along local bed normal
+weak_depth = 0.16
+notch_length = 0.72            # initially debonded length at the downhill end
+relax_seconds = 0.35           # first half ramps gravity, second half holds it
+relax_rate = 90.0              # s^-1, damping during preload only
+
+[solver]
+dx = 0.10                      # grid spacing in metres
+points_per_axis = 2            # 2 x 2 x 2 nominal quadrature per cell
+fps = 24
+frames = 145                   # 0 through 6 seconds
+dt_max = 0.002
+cfl = 0.35
+gravity = 9.81
+mu_slope = 0.95                # bed friction; M below controls internal friction
+mu_flat = 0.65
+reference_dx = 0.05            # alpha below is defined for this reference resolution
+domain_min = [-4.0, -2.8, -0.64]
+domain_max = [6.2, 2.8, 3.8]
+
+# Material.density in kg/m^3, young and p0 in Pa; other constants dimensionless.
+[slab]
+density = 279.0
+young = 12000000.0
+poisson = 0.30
+p0 = 93000.0
+beta = 0.05
+M = 0.50
+xi = 30.0
+alpha = 0.0
+
+[weak]
+density = 100.0
+young = 1000000.0
+poisson = 0.30
+p0 = 6200.0
+beta = 0.20
+M = 1.65
+xi = 0.05
+alpha = 50.0

@@ -1,0 +1,36 @@
+{
+  "resolution": [
+    1280,
+    720
+  ],
+  "samples": [
+    {
+      "first": 1,
+      "last": 71,
+      "min_spp": 3,
+      "max_spp": 8,
+      "noise_threshold": 0.09
+    },
+    {
+      "first": 72,
+      "last": 151,
+      "min_spp": 4,
+      "max_spp": 12,
+      "noise_threshold": 0.07
+    },
+    {
+      "first": 152,
+      "last": 242,
+      "min_spp": 3,
+      "max_spp": 8,
+      "noise_threshold": 0.075
+    },
+    {
+      "first": 243,
+      "last": 300,
+      "min_spp": 3,
+      "max_spp": 8,
+      "noise_threshold": 0.075
+    }
+  ]
+}

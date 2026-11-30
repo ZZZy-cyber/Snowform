@@ -1,0 +1,13 @@
+# SI. Empirical dry-snow relations.
+ice_density = 917.0
+young_prefactor_pa = 5.07e9
+young_exponent = 5.13
+tensile_prefactor_pa = 79700.0
+tensile_exponent = 2.4
+toughness_prefactor_pa_sqrt_m = 13000.0
+toughness_exponent = 1.9
+# Normal stress compression parameters inherited from the inverse fit to Kinosita.
+compression = "materials/dry_snow_column_v1.toml"
+transport = "wind_fetch.toml"
+# Dry-flow basal shear / normal stress; reference within the measured chute range.
+chute_friction = 0.40

@@ -1,0 +1,33 @@
+# Mesoscopic dry-snow fracture experiment. Lengths in metres.
+seed = 417
+weak_subdivide_fraction = 0.72
+interpatch_strain = 0.0035
+intrapatch_strain = 0.18
+bond_compliance = 0.00030       # m/N, mesoscale effective compliance per axial link
+substeps = 12
+iterations = 5
+slope_friction = 0.51           # residual bed contact
+flat_friction = 0.78
+grain_friction = 0.38
+
+[compaction]
+yield_strain = 0.009
+hardening = 0.20
+cap = 0.28
+compaction_seconds = 0.014
+damage_seconds = 0.0075
+axial_damping = 0.15
+crushing_work_ratio = 0.022
+
+# Anchor fractions and normals use downslope, cross-slope, bed-normal coordinates.
+# The third surface branches downhill from the first transverse surface.
+[weak_planes]
+anchors = [[0.32,0.50,0.50],[0.70,0.50,0.50],[0.56,0.47,0.50]]
+normals = [[1.0,-0.14,0.12],[1.0,0.24,-0.10],[-0.23,1.0,0.09]]
+branch_from = [-1,-1,0]
+edge_width_m = 0.086
+edge_strain = 0.025
+rim_width_m = 0.085
+rim_strain = 0.022
+matrix_strain = 0.012
+lenses = 19

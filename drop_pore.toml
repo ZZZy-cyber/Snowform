@@ -1,0 +1,28 @@
+# Local indentation of a porous dry snow pile. SI units.
+# Effective drop-test parameters. The locking density is the asymptote of the hardening curve.
+[cube]
+edge_m = 0.16
+mass_kg = 2.5
+clearance_m = 0.34
+friction = 0.32
+
+[pile]
+radius_m = 0.44
+height_m = 0.28
+density_kg_m3 = 125.0
+young_pa = 260000.0
+poisson = 0.008
+cap_pa = 3600.0
+
+[numerics]
+dx_m = 0.018
+point_spacing_m = 0.01512
+fps = 60
+seconds = 1.50
+gravity = 9.81
+seed = 473
+
+[pore_collapse]
+locking_density_kg_m3 = 510.0
+hardening_ratio = 0.50
+tensile_strength_pa = 80.0

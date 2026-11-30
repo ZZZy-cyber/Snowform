@@ -1,0 +1,8 @@
+# Fine-snow transport only. Bulk trajectory and initial fine mass budget come from solid.npz.
+side_shedding = true
+
+# Effective projected-size mass loading. Yagi (1970), natural airborne ice crystals.
+# The irregular crystal population is an analogue for loose powder, not an impact measurement.
+[settling_proxy]
+diameter_m = 0.000103
+fall_speed_m_s = 0.107

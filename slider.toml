@@ -1,0 +1,35 @@
+material_file = "materials/dry_snow_column_v1.toml"
+
+[cube]
+shape = "guided_slider"
+edge_m = 0.12
+mass_kg = 0.90
+centre_height_m = 0.080
+initial_speed_m_s = 2.80
+clearance_m = 0.055
+friction = 0.32
+
+[pile]
+radius_m = 0.245
+height_m = 0.155
+
+[numerics]
+dx_m = 0.018
+point_spacing_m = 0.0125
+fps = 60
+seconds = 1.6
+gravity = 9.81
+seed = 473
+
+[powder]
+air_pitch_m = 0.024
+air_substeps = 2
+available_mass_fraction = 0.012
+parcels_per_point = 32
+min_diameter_m = 0.000045
+max_diameter_m = 0.000140
+entrainment_speed_m_s = 0.22
+mean_exposure_m = 0.012
+exposed_depth_m = 0.020
+turbulence_memory_s = 0.095
+seed = 9743

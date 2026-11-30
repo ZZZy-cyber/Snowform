@@ -1,0 +1,42 @@
+# Local indentation of a porous dry snow pile. SI units.
+# Effective fit to Kinosita Fig. 6 with a check on the 16 cm cube rim.
+[cube]
+edge_m = 0.16
+mass_kg = 2.5
+clearance_m = 0.34
+friction = 0.32
+
+[pile]
+radius_m = 0.44
+height_m = 0.28
+density_kg_m3 = 125.0
+# Reference elastic modulus at 150 kg/m3. The initial_stiffness section transfers it across densities.
+young_pa = 105000
+poisson = 0.008
+cap_pa = 3450
+
+[numerics]
+particle_contact_half_extent = 0.35
+dx_m = 0.018
+point_spacing_m = 0.01512
+fps = 240
+seconds = 1.50
+gravity = 9.81
+seed = 473
+
+[pore_collapse]
+relaxed_cap_fraction = 0.004
+relaxation_s = 0.025
+volumetric_cap = true
+locking_density_kg_m3 = 585
+hardening_ratio = 0.013
+tensile_strength_pa = 80.0
+residual_ratio = 0.05
+softening_log_strain = 0.019
+dense_tensile_gain_pa = 35000
+dense_modulus_gain = 0.9
+network_onset_kg_m3 = 165
+
+[initial_stiffness]
+reference_density_kg_m3 = 150.0
+density_exponent = 3.75

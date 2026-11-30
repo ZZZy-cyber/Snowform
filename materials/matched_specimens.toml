@@ -1,0 +1,10 @@
+# Matched laboratory specimens. All other scenarios keep their shared material card.
+[cylinder]
+law = "packed"
+cap_pa = 4700.0
+hardening_ratio = 0.006
+
+[tunnel]
+boundary_case = "drifting"
+source_fraction = 0.0724
+full_bed = true

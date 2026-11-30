@@ -1,0 +1,10 @@
+# Dilute ice parcels above the moving bed. Lengths are in metres, time in seconds.
+seed = 347
+air_pitch_m = 0.095
+air_substeps = 2
+available_mass_fraction = 0.008
+min_diameter_m = 0.000065
+max_diameter_m = 0.000165
+entrainment_speed_m_s = 0.30
+mean_exposure_m = 0.42
+turbulence_memory_s = 0.23

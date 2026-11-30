@@ -1,0 +1,6 @@
+# Frozen Stage 1 selection. Resolving these methods never changes a solver state.
+[scene]
+slope = "volume"
+impactor = "compact"
+wind = "guarded"
+snow_cube = "material_grid"

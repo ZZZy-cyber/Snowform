@@ -1,0 +1,42 @@
+{
+  "levels": {
+    "base": [
+      0.00285,
+      0.0045
+    ],
+    "high": [
+      0.0015,
+      0.00237
+    ],
+    "ultra": [
+      0.001,
+      0.00158
+    ],
+    "extreme": [
+      0.00075,
+      0.00118
+    ],
+    "local": [
+      0.0005,
+      0.00079
+    ]
+  },
+  "local_patch_bounds_xy_m": [
+    [
+      -0.125,
+      -0.012
+    ],
+    [
+      -0.101,
+      0.012
+    ]
+  ],
+  "finite_horizon_m": 0.003,
+  "damage_radius_m": 0.005,
+  "cfl": 0.3,
+  "wall_hours_total": 12,
+  "max_vram_fraction": 0.85,
+  "min_free_vram_bytes": 10000000000,
+  "max_ram_fraction": 0.8,
+  "min_free_data_bytes": 8000000000
+}

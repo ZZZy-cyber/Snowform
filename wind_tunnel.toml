@@ -1,0 +1,28 @@
+[wind]
+speed_m_s = 6.2
+reference_height_m = 0.25
+roughness_m = 0.00010
+rise_s = 2.0
+shutdown_s = 900.0
+time_lapse = 96.0
+fall_s = 2.0
+settle_s = 4.0
+
+[bed]
+dx_m = 0.0125
+x_limits_m = [-0.35, 0.85]
+y_limits_m = [-0.35, 0.35]
+roof_m = 0.55
+layer_edges_m = [0.010, 0.025, 0.050]
+threshold_m_s = [0.28, 0.29, 0.30, 0.31]
+repose_deg = 33.0
+fetch_m = 0.16
+fine_fraction = 0.10
+coarse_diameter_um = [160, 330]
+
+[time]
+step_s = 0.0125
+source_period_steps = 12
+flow_update_steps = 16
+fps = 16
+seed = 6221

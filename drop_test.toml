@@ -1,0 +1,24 @@
+# Loose dry snow and a free, axis-aligned cube at release. All units SI.
+[cube]
+edge_m = 0.16
+mass_kg = 2.5
+clearance_m = 0.34
+friction = 0.32
+
+[pile]
+radius_m = 0.44
+height_m = 0.28
+density_kg_m3 = 125.0
+young_pa = 65000.0
+poisson = 0.23
+cap_pa = 650.0
+cohesion_ratio = 0.015
+critical_state_slope = 1.15
+hardening = 0.17
+
+[numerics]
+dx_m = 0.028
+fps = 60
+seconds = 1.50
+gravity = 9.81
+seed = 473

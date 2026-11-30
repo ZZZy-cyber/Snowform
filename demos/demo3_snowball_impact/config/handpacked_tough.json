@@ -1,0 +1,7 @@
+{
+  "tensile_strength_Pa": 16800,
+  "fracture_energy_J_m2": 2.65,
+  "compressive_offset_Pa": 2900,
+  "compressive_hardening_Pa": 11000,
+  "disorder_log_std": 0.9
+}

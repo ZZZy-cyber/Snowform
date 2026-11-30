@@ -1,0 +1,18 @@
+material = "measured_snow_borstad2011"
+density_kg_m3 = 155.0
+temperature_c = -5.2
+young_modulus_pa = 2900000.0
+poisson_ratio = 0.20
+tensile_strength_pa = 10000.0
+fracture_energy_j_m2 = 0.60
+nonlocal_radius_m = 0.005
+elastic_limit_strain = 0.0034
+softening_ductility_strain = 0.0094
+ice_density_kg_m3 = 917.0
+source_doi = "10.1016/j.coldregions.2011.09.010"
+[exploratory]
+shear_cohesion_pa = 10000.0
+friction = 0.4
+cap_pa = 3450.0
+hardening_pa = 13000.0
+locking_density_kg_m3 = 585.0

@@ -1,0 +1,18 @@
+material = "exploratory_weak_layer"
+density_kg_m3 = 130.0
+young_modulus_pa = 250000.0
+poisson_ratio = 0.13
+thickness_m = 0.020
+shear_strength_pa = 1000.0
+effective_fracture_energy_j_m2 = 0.40
+[exploratory]
+tensile_strength_pa = 10000.0
+opening_fracture_energy_j_m2 = 0.08
+friction = 0.4
+cap_pa = 120.0
+hardening_pa = 845.0
+locking_density_kg_m3 = 585.0
+# No tensile curve available. Separate inherited tensile strength and energy are
+# mutually incompatible with a 5 mm exponential process band. Tensile failure
+# is disabled for this weak layer until its mode-I law is known.
+tensile_damage_enabled = false

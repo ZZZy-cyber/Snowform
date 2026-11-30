@@ -1,0 +1,63 @@
+[wind]
+speed_m_s = 6.2
+reference_height_m = 0.25
+roughness_m = 0.00010
+rise_s = 2.0
+shutdown_s = 900.0
+time_lapse = 96.0
+fall_s = 2.0
+settle_s = 4.0
+
+[bed]
+aerodynamic_source_efficiency = 0.06
+fixed_transport_scale = true
+simultaneous_slopes = true
+dx_m = 0.0125
+x_limits_m = [-0.35, 0.85]
+y_limits_m = [-0.35, 0.35]
+roof_m = 0.55
+layer_edges_m = [0.010, 0.025, 0.050]
+threshold_m_s = [0.28, 0.29, 0.30, 0.31]
+initial_filter_cells = 1.9
+landing_spread_cells = [0.38, 0.32]
+creep_m2_s = 0.00000065
+crest_width_cells = 2.0
+crest_shear = 0.0
+repose_deg = 30.0
+fetch_m = 0.16
+fine_fraction = 0.10
+coarse_diameter_um = [125, 650]
+coarse_median_um = 255
+coarse_log_sigma = 0.39
+native_threshold_cv = 0.22
+deposit_threshold_cv = 0.27
+bond_lengths_m = [0.042, 0.028]
+
+[time]
+step_s = 0.0125
+source_period_steps = 12
+flow_update_steps = 16
+fps = 16
+seed = 6221
+
+[display]
+resolved_grains = true
+bed_relief_m = 0.004
+filtered_surface = true
+fine_display_scale = 2.8
+coarse_display_scale = 2.35
+max_samples_per_parcel = 4
+shutter_s = 0.00025
+
+[audit_exchange]
+enabled = true
+
+[contacts]
+mode = "midpoint"
+audit = true
+
+[splash]
+secondary = true
+secondary_energy_fraction = 0.08
+ejection_scale_m_s = 6.19
+secondary_angle_deg = 55.0

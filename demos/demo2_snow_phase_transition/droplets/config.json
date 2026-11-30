@@ -1,0 +1,118 @@
+{
+  "title": "Frozen Touch / Demo 2-R",
+  "fps": 30,
+  "seconds": 20,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "cells_xy": 56,
+  "cells_depth": 44,
+  "pitch_m": 0.000625,
+  "temperature_snow_c": -17.0,
+  "temperature_air_c": -21.0,
+  "temperature_slate_c": -16.0,
+  "temperature_water_c": 0.2,
+  "ice_density": 917,
+  "water_density": 1000,
+  "ice_heat_capacity": 2100,
+  "water_heat_capacity": 4200,
+  "latent_heat": 333500,
+  "air_h_w_m2k": 24,
+  "entry_m_s": 1.8e-05,
+  "gravity_m_s": 0.0012,
+  "capillary_m2_s": 6.5e-07,
+  "dt_s": 0.02,
+  "max_time_s": 960,
+  "drop_capillarity": {
+    "apparent_contact_angle_deg": 70.0,
+    "contact_decay_s_inv": 35.0,
+    "viscosity_pa_s": 0.00179
+  },
+  "freefall_height_m": 0.011,
+  "drops": [
+    {
+      "impact_s": 0.35,
+      "xy_mm": [
+        -1.0,
+        -0.4
+      ],
+      "diameter_mm": 5.04,
+      "impact_frame": 73
+    },
+    {
+      "impact_s": 6.35,
+      "xy_mm": [
+        0.4,
+        0.35
+      ],
+      "diameter_mm": 5.04,
+      "impact_frame": 100
+    },
+    {
+      "impact_s": 12.35,
+      "xy_mm": [
+        1.0,
+        -0.35
+      ],
+      "diameter_mm": 5.04,
+      "impact_frame": 127
+    },
+    {
+      "impact_s": 18.35,
+      "xy_mm": [
+        -0.3,
+        0.5
+      ],
+      "diameter_mm": 5.04,
+      "impact_frame": 154
+    },
+    {
+      "impact_s": 24.35,
+      "xy_mm": [
+        0.6,
+        -0.45
+      ],
+      "diameter_mm": 5.04,
+      "impact_frame": 181
+    },
+    {
+      "impact_s": 30.35,
+      "xy_mm": [
+        -0.6,
+        0.3
+      ],
+      "diameter_mm": 5.04,
+      "impact_frame": 208
+    },
+    {
+      "impact_s": 36.35,
+      "xy_mm": [
+        0.2,
+        -0.1
+      ],
+      "diameter_mm": 5.04,
+      "impact_frame": 235
+    },
+    {
+      "impact_s": 42.35,
+      "xy_mm": [
+        0,
+        0
+      ],
+      "diameter_mm": 5.04,
+      "impact_frame": 262
+    }
+  ],
+  "transfer_s": 0.016,
+  "feed_s": 0.18,
+  "impact_first_s": 0.35,
+  "impact_period_s": 6.0,
+  "surface_layer_m": 0.00115,
+  "surface_density": 375.0,
+  "throat_void_fraction": 0.16,
+  "seal_scale_m": 7.5e-05,
+  "contact_slope": 0.095,
+  "basin_depth_m": 0.0024,
+  "basin_radius_m": 0.0095
+}
